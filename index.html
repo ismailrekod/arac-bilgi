@@ -1,31 +1,161 @@
-Arac Sahibi<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Arac Sahibi</title>
-<style>:root {    --bg1:#0f1115;    --bg2:#1c1f27;    --glass: rgba(255,255,255,0.06);    --text:#fff;    --sub:#9ca3af;    --accent:#25D366;    --danger:#ff3b30;}
-*{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,sans-serif;}
-body{    background: linear-gradient(180deg,var(--bg1),var(--bg2));    color:var(--text);    overflow-x:hidden;}
-/* ANIMATION */.fade-in{    opacity:0;    transform:translateY(20px);    animation:fade 0.6s ease forwards;}@keyframes fade{    to{opacity:1;transform:translateY(0);}}
-/* CONTAINER */.container{    max-width:480px;    margin:auto;    padding:20px;}
-/* HEADER */.header{    text-align:center;    margin-bottom:25px;}.plate{    font-size:34px;    font-weight:800;    letter-spacing:3px;}.subtitle{    font-size:14px;    color:var(--sub);    margin-top:5px;}
-/* BUTTON */.btn{    display:block;    width:100%;    padding:16px;    margin-bottom:12px;    border-radius:16px;    text-decoration:none;    font-weight:600;    text-align:center;    position:relative;    overflow:hidden;    background:var(--glass);    backdrop-filter: blur(12px);    transition:.2s;}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Araç Sahibi</title>
+
+<style>
+:root {
+  --bg1:#0f1115;
+  --bg2:#1c1f27;
+  --glass: rgba(255,255,255,0.06);
+  --text:#fff;
+  --sub:#9ca3af;
+  --accent:#25D366;
+  --danger:#ff3b30;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+}
+
+body{
+  background: linear-gradient(180deg,var(--bg1),var(--bg2));
+  color:var(--text);
+}
+
+/* CONTAINER */
+.container{
+  max-width:480px;
+  margin:auto;
+  padding:20px;
+  padding-bottom:90px; /* sticky çakışmasın */
+}
+
+/* HEADER */
+.header{
+  text-align:center;
+  margin-bottom:25px;
+}
+.plate{
+  font-size:34px;
+  font-weight:800;
+  letter-spacing:3px;
+}
+.subtitle{
+  font-size:14px;
+  color:var(--sub);
+  margin-top:5px;
+}
+
+/* BUTTON */
+.btn{
+  display:block;
+  width:100%;
+  padding:16px;
+  margin-bottom:12px;
+  border-radius:16px;
+  text-decoration:none;
+  font-weight:600;
+  text-align:center;
+  background:var(--glass);
+  backdrop-filter: blur(12px);
+  transition:.2s;
+}
+
 .btn:active{transform:scale(.96);}
-.btn.call{background:var(--danger);}.btn.whatsapp{background:var(--accent);}
-/* ripple */.btn::after{    content:"";    position:absolute;    width:0;    height:0;    background:rgba(255,255,255,0.3);    border-radius:50%;    transform:translate(-50%,-50%);    pointer-events:none;}.btn:active::after{    width:200px;height:200px;    transition:0.4s;}
-/* CARDS */.section-title{    margin:20px 0 10px;    font-size:13px;    color:var(--sub);}
-.card{    display:block;    padding:14px;    margin-bottom:10px;    border-radius:16px;    background:var(--glass);    text-decoration:none;    color:white;    backdrop-filter: blur(14px);    transition:.2s;}.card:hover{background:rgba(255,255,255,0.08);}.card:active{transform:scale(.96);}
-/* FOOTER */.footer{    text-align:center;    font-size:12px;    color:var(--sub);    margin-top:20px;}
-/* STICKY */.sticky{    position:fixed;    bottom:0;    left:0;    width:100%;    display:flex;}.sticky a{    flex:1;    padding:14px;    text-align:center;    text-decoration:none;    font-weight:bold;    color:white;}.sticky .call{background:var(--danger);}.sticky .whatsapp{background:var(--accent);}</style></head>
+
+.btn.call{background:var(--danger);}
+.btn.whatsapp{background:var(--accent);}
+
+/* CARD */
+.section-title{
+  margin:20px 0 10px;
+  font-size:13px;
+  color:var(--sub);
+}
+
+.card{
+  display:block;
+  padding:14px;
+  margin-bottom:10px;
+  border-radius:16px;
+  background:var(--glass);
+  text-decoration:none;
+  color:white;
+  backdrop-filter: blur(14px);
+  transition:.2s;
+}
+
+.card:active{transform:scale(.96);}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:var(--sub);
+  margin-top:20px;
+}
+
+/* STICKY */
+.sticky{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  display:flex;
+}
+
+.sticky a{
+  flex:1;
+  padding:14px;
+  text-align:center;
+  text-decoration:none;
+  font-weight:bold;
+  color:white;
+}
+
+.sticky .call{background:var(--danger);}
+.sticky .whatsapp{background:var(--accent);}
+
+</style>
+</head>
+
 <body>
+
 <div class="container">
-<div class="header fade-in">    <div class="plate">06 AG 6637</div>    <div class="subtitle">Arac sahibi ile hizli iletisim</div></div>
-<a class="btn call fade-in" href="tel:905054577157">HEMEN ARA</a><a class="btn whatsapp fade-in" href="https://wa.me/905054577157">WhatsApp</a>
-<div class="section-title fade-in">HIZLI MESAJ GONDER</div>
-<a class="card fade-in" href="https://wa.me/905054577157?text=Merhaba,%20araciniz%20yolu%20kapatiyor.">Araciniz yolu kapatiyor</a>
-<a class="card fade-in" href="https://wa.me/905054577157?text=Acil%20bir%20durum%20var.">Acil durum</a>
-<a class="card fade-in" href="https://wa.me/905054577157?text=Araciniz%20gecisi%20engelliyor.">Gecis engellenmis</a>
-<a class="card fade-in" href="https://wa.me/905054577157?text=Bilgi%20almak%20istiyorum.">Bilgi talebi</a>
-<a class="card fade-in" href="https://wa.me/905054577157?text=Geri%20donus%20yapabilir%20misiniz?">Geri donus talebi</a>
-<a class="btn whatsapp fade-in" href="https://wa.me/905054577157?text=Fotograf%20gonderecegim.">Fotograf Gonder</a>
-<div class="footer fade-in">Bu QR kod yalnizca acil durumlar icindir.</div>
+
+  <div class="header">
+    <div class="plate">06 AG 6637</div>
+    <div class="subtitle">Araç sahibi ile hızlı iletişim</div>
+  </div>
+
+  <a class="btn call" href="tel:+905054577157">📞 HEMEN ARA</a>
+  <a class="btn whatsapp" href="https://wa.me/905054577157">💬 WhatsApp</a>
+
+  <div class="section-title">HIZLI MESAJ GÖNDER</div>
+
+  <a class="card" href="https://wa.me/905054577157?text=Merhaba,%20araciniz%20yolu%20kapatiyor.">🚧 Aracınız yolu kapatıyor</a>
+  <a class="card" href="https://wa.me/905054577157?text=Acil%20bir%20durum%20var.">🚨 Acil durum</a>
+  <a class="card" href="https://wa.me/905054577157?text=Araciniz%20gecisi%20engelliyor.">🚫 Geçiş engellenmiş</a>
+  <a class="card" href="https://wa.me/905054577157?text=Bilgi%20almak%20istiyorum.">ℹ️ Bilgi talebi</a>
+  <a class="card" href="https://wa.me/905054577157?text=Geri%20donus%20yapabilir%20misiniz?">🔁 Geri dönüş talebi</a>
+  <a class="btn whatsapp" href="https://wa.me/905054577157?text=Fotograf%20gonderecegim.">📷 Fotoğraf gönder</a>
+
+  <div class="footer">
+    Bu QR kod yalnızca acil durumlar içindir.
+  </div>
+
 </div>
-<div class="sticky"><a class="call" href="tel:+905054577157">ARA</a><a class="whatsapp" href="https://wa.me/905054577157">WhatsApp</a></div>
-<script>document.querySelectorAll('.btn, .card').forEach(el=>{    el.addEventListener('click',()=>{        if(navigator.vibrate) navigator.vibrate(30);    });});</script>
-</body></html>
+
+<div class="sticky">
+  <a class="call" href="tel:+905054577157">ARA</a>
+  <a class="whatsapp" href="https://wa.me/905054577157">WhatsApp</a>
+</div>
+
+</body>
+</html>
