@@ -41,26 +41,48 @@ body{
   text-align:center;
   margin-bottom:25px;
 }
-.plate{
-  font-size:55px;
-  font-weight:800;
-  letter-spacing:4px;
+.plate {
+  position: relative;
+  display: inline-block;
+  font-weight: 800;
+  font-family: 'Arial', sans-serif;
+  font-size: 50px;
+  letter-spacing: 3px;
+  padding: 10px 20px;
+  color: black;
 
-  background: linear-gradient(90deg, #ff0000, #00ffcc, #0066ff, #ff00cc);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background: white;
+  border-radius: 8px;
+  border: 2px solid #000;
+  text-align: center;
+  min-width: 220px;
 
-  text-shadow:
-    0 0 10px rgba(255,255,255,0.5),
-    0 0 20px rgba(0,255,255,0.5);
-
-  background-size: 200%;
-  animation: rgbMove 4s linear infinite;
+  /* Glow animasyonu */
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  animation: glow 2s ease-in-out infinite alternate;
 }
 
-@keyframes rgbMove {
-  0% {background-position: 0%;}
-  100% {background-position: 200%;}
+.plate::before {
+  content: "TR";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50px;
+  height: 100%;
+  background: linear-gradient(to bottom, #0054A6, #0080FF); /* TR mavi bandı */
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+@keyframes glow {
+  0% {box-shadow: 0 0 5px rgba(0,0,0,0.3);}
+  50% {box-shadow: 0 0 15px rgba(0,0,0,0.6);}
+  100% {box-shadow: 0 0 5px rgba(0,0,0,0.3);}
 }
 .subtitle{
   font-size:14px;
