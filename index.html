@@ -45,13 +45,22 @@ body{
   font-size:55px;
   font-weight:800;
   letter-spacing:4px;
-  color:#fff;
+
+  background: linear-gradient(90deg, #ff0000, #00ffcc, #0066ff, #ff00cc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 
   text-shadow:
-    0 0 5px #fff,
-    0 0 10px #0ff,
-    0 0 20px #0ff,
-    0 0 40px #0ff;
+    0 0 10px rgba(255,255,255,0.5),
+    0 0 20px rgba(0,255,255,0.5);
+
+  background-size: 200%;
+  animation: rgbMove 4s linear infinite;
+}
+
+@keyframes rgbMove {
+  0% {background-position: 0%;}
+  100% {background-position: 200%;}
 }
 .subtitle{
   font-size:14px;
